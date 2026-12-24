@@ -37,5 +37,5 @@ export function assemble(source: string) {
     if (code < 0) fail(`instrucción desconocida "${op}"`);
     bytes.push(code, op === 'HLT' || op === 'OUT' ? 0 : value());
   }
-  return { bytes, lineAt };
+  return { bytes, lineAt, labels };
 }

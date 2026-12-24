@@ -50,3 +50,13 @@ header { text-align: center; } header h1 { font-size: clamp(2.5rem, 9vw, 5rem); 
 .registers b { display: block; animation: flash .4s; }
 @keyframes flash { from { color: var(--neon); transform: scale(1.35); } }
 @media (prefers-reduced-motion: reduce) { .registers b { animation: none; } .demos button { transition: none; } }
+.lessons { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 8px; margin-bottom: 8px; }
+.lessons button { display: flex; align-items: center; gap: 8px; text-align: left; background: var(--panel); }
+.lessons span { flex-shrink: 0; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--neon); color: var(--neon); }
+.lessons button[aria-pressed="true"] { border-color: var(--neon); box-shadow: 0 0 18px #39ff1466; }
+.lessons .done span { background: var(--neon); color: #000; }
+.demos span { font-size: 1.4rem; }
+.lesson h3 { color: var(--neon); margin: 0; }
+.lesson { margin-bottom: 10px; }
+.win { color: #000; background: var(--neon); border-radius: 8px; padding: 10px 14px; font-weight: 700; }
+textarea { height: 420px; }
